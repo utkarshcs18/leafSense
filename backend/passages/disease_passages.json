@@ -1,0 +1,123 @@
+{
+  "healthy": {
+    "display_name_en": "Healthy Tomato Leaf",
+    "display_name_hi": "स्वस्थ टमाटर की पत्ती",
+    "passages": [
+      {
+        "id": "H1",
+        "source": "ICAR-IIVR Tomato Cultivation Advisory",
+        "url": "https://iivr.icar.gov.in/",
+        "text_en": "Healthy tomato foliage shows uniform deep-green coloration without necrotic spots, water-soaked lesions, concentric rings, or velvety mould growth on the underside. Maintain regular morning drip irrigation and avoid wetting leaves late in the evening to prevent fungal spore germination.",
+        "text_hi": "स्वस्थ टमाटर की पत्तियाँ बिना किसी काले धब्बे, पानी से भीगे घाव, गोल छल्ले या निचली सतह पर मखमली फफूंद के एक समान गहरे हरे रंग की होती हैं। फफूंद जनित रोगों से बचाव के लिए सुबह के समय ड्रिप सिंचाई करें और शाम को पत्तियों को गीला करने से बचें।"
+      },
+      {
+        "id": "H2",
+        "source": "Krishi Vigyan Kendra (KVK) Integrated Crop Management",
+        "url": "https://kvk.icar.gov.in/",
+        "text_en": "Continue weekly scouting of lower and middle canopy leaves, especially after rain or high humidity. Keep field borders weed-free, ensure proper plant spacing for airflow, and apply balanced NPK and calcium nutrition to sustain plant vigour.",
+        "text_hi": "विशेष रूप से बारिश या अधिक नमी के बाद निचली और मध्य पत्तियों की साप्ताहिक निगरानी जारी रखें। खेत की मेड़ों को खरपतवार से मुक्त रखें, हवा के संचार के लिए पौधों के बीच उचित दूरी बनाए रखें और पौधे की मजबूती के लिए संतुलित एनपीके व कैल्शियम पोषण दें।"
+      }
+    ]
+  },
+  "early_blight": {
+    "display_name_en": "Early Blight (Alternaria solani)",
+    "display_name_hi": "अगेती झुलसा (Alternaria solani)",
+    "passages": [
+      {
+        "id": "EB1",
+        "source": "TNAU Agritech Portal - Tomato Early Blight",
+        "url": "https://agritech.tnau.ac.in/",
+        "text_en": "Early blight, caused by Alternaria solani, typically appears first on older lower leaves as dark brown to black spots with characteristic concentric target-like rings surrounded by a yellow chlorotic halo. Warm temperatures (24-29°C) and alternating wet and dry periods favour rapid spread.",
+        "text_hi": "अगेती झुलसा (Alternaria solani) आमतौर पर पहले पुरानी निचली पत्तियों पर गहरे भूरे से काले धब्बों के रूप में दिखाई देता है, जिनमें विशिष्ट गोल छल्ले (टारगेट रिंग) और चारों ओर पीला घेरा होता है। 24-29°C तापमान और बारी-बारी से गीला व सूखा मौसम इसके फैलाव को बढ़ाता है।"
+      },
+      {
+        "id": "EB2",
+        "source": "ICAR-IIVR / KVK Plant Protection Guidelines",
+        "url": "https://iivr.icar.gov.in/",
+        "text_en": "Cultural management: prune and destroy severely infected lower leaves away from the field, stake plants to keep foliage off the soil, mulch soil to reduce rain splash, and practice 2-3 year crop rotation with non-solanaceous crops.",
+        "text_hi": "सस्य प्रबंधन: गंभीर रूप से संक्रमित निचली पत्तियों को तोड़कर खेत से दूर नष्ट करें, पौधों को सहारा (स्टेकिंग) दें ताकि पत्तियाँ मिट्टी को न छुएं, बारिश की छींटों से बचाने के लिए मल्चिंग करें और गैर-सोलेनेसी फसलों के साथ 2-3 साल का फसल चक्र अपनाएं।"
+      },
+      {
+        "id": "EB3",
+        "source": "UC IPM Tomato Pest Management Guidelines",
+        "url": "https://ipm.ucanr.edu/",
+        "text_en": "If disease pressure increases, consult a local Krishi Vigyan Kendra (KVK) or agriculture officer before spraying protectant or systemic fungicides (such as mancozeb, chlorothalonil, or azoxystrobin) at recommended label rates and pre-harvest intervals.",
+        "text_hi": "यदि रोग का प्रकोप बढ़ता है, तो किसी भी फफूंदनाशी (जैसे मैनकोज़ेब, क्लोरोथालोनिल या एज़ोक्सीस्ट्रोबिन) का छिड़काव करने से पहले स्थानीय कृषि विज्ञान केंद्र (KVK) या कृषि अधिकारी से अनुशंसित मात्रा और प्रतीक्षा अवधि की पुष्टि अवश्य करें।"
+      }
+    ]
+  },
+  "late_blight": {
+    "display_name_en": "Late Blight (Phytophthora infestans)",
+    "display_name_hi": "पछेती झुलसा (Phytophthora infestans)",
+    "passages": [
+      {
+        "id": "LB1",
+        "source": "Cornell Vegetable MD Online - Late Blight",
+        "url": "https://vegetablemdonline.ppath.cornell.edu/",
+        "text_en": "Late blight, caused by the oomycete Phytophthora infestans, produces irregular, rapidly expanding pale-green to dark brown water-soaked lesions on leaves and stems. Under cool, humid conditions (15-22°C, >90% RH), a white cottony/downy growth of sporangia is often visible on the leaf underside.",
+        "text_hi": "पछेती झुलसा (Phytophthora infestans) पत्तियों और तनों पर अनियमित, तेजी से फैलने वाले हल्के हरे से गहरे भूरे रंग के पानी से भीगे धब्बे बनाता है। ठंडे और नम मौसम (15-22°C, 90% से अधिक नमी) में पत्ती की निचली सतह पर सफेद रुई जैसी फफूंद दिखाई दे सकती है।"
+      },
+      {
+        "id": "LB2",
+        "source": "ICAR-CPRI & KVK Late Blight Advisory",
+        "url": "https://kvk.icar.gov.in/",
+        "text_en": "Late blight can destroy an entire crop within days during wet weather. Immediately remove and bag infected plants to prevent airborne sporangia spread, avoid overhead irrigation, and eliminate volunteer tomato or potato plants nearby.",
+        "text_hi": "नम मौसम में पछेती झुलसा कुछ ही दिनों में पूरी फसल को नष्ट कर सकता है। हवा से फैलने वाले बीजाणुओं को रोकने के लिए संक्रमित पौधों को तुरंत उखाड़कर थैले में बंद कर नष्ट करें, ऊपर से सिंचाई न करें और आसपास के स्वैच्छिक टमाटर या आलू के पौधों को हटा दें।"
+      },
+      {
+        "id": "LB3",
+        "source": "TNAU / ICAR Fungicide Stewardship Note",
+        "url": "https://agritech.tnau.ac.in/",
+        "text_en": "Because Phytophthora infestans is an oomycete (not a true fungus), standard fungicides may be ineffective once established. Contact your local KVK or agriculture extension officer promptly for targeted oomycete-active recommendations and resistance-management rotations.",
+        "text_hi": "चूंकि Phytophthora infestans एक ऊमाइसीट (oomycete) है, इसलिए सामान्य फफूंदनाशी रोग बढ़ने पर प्रभावी नहीं हो सकते। लक्षित उपचार और प्रतिरोध प्रबंधन के लिए तुरंत अपने नजदीकी कृषि विज्ञान केंद्र (KVK) या कृषि विस्तार अधिकारी से संपर्क करें।"
+      }
+    ]
+  },
+  "leaf_mould": {
+    "display_name_en": "Leaf Mould (Passalora fulva)",
+    "display_name_hi": "पत्ती का फफूंद रोग / लीफ मोल्ड (Passalora fulva)",
+    "passages": [
+      {
+        "id": "LM1",
+        "source": "UC IPM & Cornell Greenhouse Tomato Guide",
+        "url": "https://ipm.ucanr.edu/",
+        "text_en": "Tomato leaf mould (Passalora fulva, syn. Fulvia fulva) causes pale-green or yellowish diffuse spots on the upper leaf surface, paired with a distinctive olive-green to greyish-purple velvety fungal mat on the corresponding underside. It thrives in high humidity (>85% RH) in polyhouses and dense canopies.",
+        "text_hi": "टमाटर का लीफ मोल्ड (Passalora fulva) पत्ती की ऊपरी सतह पर हल्के हरे या पीले धब्बे बनाता है, और ठीक उसके नीचे की सतह पर जैतून-हरे से भूरे-बैंगनी रंग की मखमली फफूंद दिखाई देती है। यह पॉलीहाउस और घनी फसल में उच्च आर्द्रता (>85% नमी) में तेजी से फैलता है।"
+      },
+      {
+        "id": "LM2",
+        "source": "ICAR Protected Cultivation Advisory",
+        "url": "https://iivr.icar.gov.in/",
+        "text_en": "Lowering relative humidity below 85% is the primary control: increase polyhouse ventilation, prune excess lower leaves and suckers for air movement, water at the root zone in the morning, and sanitize stakes and trellises between crops.",
+        "text_hi": "सापेक्ष आर्द्रता को 85% से कम रखना मुख्य नियंत्रण उपाय है: पॉलीहाउस में वेंटिलेशन बढ़ाएं, हवा के प्रवाह के लिए अतिरिक्त निचली पत्तियों और कल्लों की छंटाई करें, सुबह जड़ों के पास सिंचाई करें और फसलों के बीच सहारे की छड़ियों को साफ करें।"
+      },
+      {
+        "id": "LM3",
+        "source": "KVK Integrated Disease Management",
+        "url": "https://kvk.icar.gov.in/",
+        "text_en": "Remove and dispose of heavily infected leaves carefully in bags to avoid shaking spores onto healthy plants. Confirm any biological or chemical spray (such as copper-based or labelled fungicides) with a local KVK specialist before application.",
+        "text_hi": "स्वस्थ पौधों पर बीजाणु गिरने से बचाने के लिए अत्यधिक संक्रमित पत्तियों को सावधानीपूर्वक थैले में बंद करके हटाएं। किसी भी जैविक या रासायनिक छिड़काव से पहले स्थानीय कृषि विज्ञान केंद्र (KVK) विशेषज्ञ से सलाह लें।"
+      }
+    ]
+  },
+  "not_sure": {
+    "display_name_en": "Uncertain Diagnosis",
+    "display_name_hi": "अनिश्चित पहचान",
+    "passages": [
+      {
+        "id": "NS1",
+        "source": "LeafSense Field Photo Guide",
+        "url": "https://kvk.icar.gov.in/",
+        "text_en": "The classifier's confidence is below the reliability threshold. This often happens with blurry photos, poor lighting, multiple overlapping leaves, non-tomato plants, or a condition outside the four supported classes (healthy, early blight, late blight, leaf mould).",
+        "text_hi": "मॉडल का विश्वास स्तर निर्धारित सीमा से कम है। ऐसा अक्सर धुंधली फोटो, कम रोशनी, कई पत्तियों के एक साथ आने, गैर-टमाटर पौधे या चार समर्थित श्रेणियों (स्वस्थ, अगेती झुलसा, पछेती झुलसा, लीफ मोल्ड) से बाहर की समस्या होने पर होता है।"
+      },
+      {
+        "id": "NS2",
+        "source": "Krishi Vigyan Kendra (KVK) Advisory",
+        "url": "https://kvk.icar.gov.in/",
+        "text_en": "Retake a clear, well-lit close-up photo of a single tomato leaf against a plain background (include both upper and lower leaf surfaces if possible). For accurate field diagnosis, consult your nearest Krishi Vigyan Kendra (KVK) or state agriculture officer.",
+        "text_hi": "सादा पृष्ठभूमि पर एक ही टमाटर की पत्ती की स्पष्ट और अच्छी रोशनी वाली नजदीकी फोटो दोबारा लें (संभव हो तो ऊपरी और निचली दोनों सतह दिखाएं)। सटीक पहचान के लिए अपने नजदीकी कृषि विज्ञान केंद्र (KVK) या राज्य कृषि अधिकारी से संपर्क करें।"
+      }
+    ]
+  }
+}
